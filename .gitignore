@@ -1,0 +1,82 @@
+# ===========================
+# Maven
+# ===========================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ===========================
+# Spring Boot
+# ===========================
+# Local application config (may contain secrets)
+application-local.yml
+application-local.properties
+
+# Postgres profile config (contains real credentials — use application-postgres.yml.example as template)
+**/application-postgres.yml
+
+# ===========================
+# H2 Embedded Database
+# ===========================
+data/
+*.db
+
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
+server.log
+
+# ===========================
+# IDE - IntelliJ IDEA
+# ===========================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ===========================
+# IDE - Eclipse / STS
+# ===========================
+.apt_generated/
+.apt_generated_tests/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# ===========================
+# IDE - VS Code
+# ===========================
+.vscode/
+
+# ===========================
+# macOS
+# ===========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# ===========================
+# Docker
+# ===========================
+# Uncomment if you don't want to track docker overrides
+# docker-compose.override.yml
+
+# ===========================
+# Environment / Secrets
+# (Never commit real credentials)
+# ===========================
+.env
+.env.*
+!.env.example
